@@ -1,0 +1,100 @@
+================================================================================
+METADADOS DA BASE DE IMAGENS
+================================================================================
+
+Base de imagens para classificação de objetos (visão computacional).
+Padrao de nomeacao dos arquivos: <objeto>_<iluminacao>_<ambiente>_<NN>
+(a ordem dos termos <iluminacao>/<ambiente> varia em alguns arquivos).
+Todos os arquivos estao no formato PNG (as imagens originais em JPG e HEIC
+foram convertidas e removidas da pasta).
+
+--------------------------------------------------------------------------------
+TABELA GLOBAL SUMARIA
+--------------------------------------------------------------------------------
+
+Nome do Atributo           | Atributo
+---------------------------+----------------------------------------------------
+Numero de classes          | 5
+Numero de imagens          | 41
+Tamanho da base (bytes)    | 179.493.351 bytes (~171,18 MB)
+Resolucao das imagens      | Variavel (largura x altura, em pixels):
+                           | 738 x 1600   -> 11 imagens
+                           | 899 x 1599   -> 8 imagens
+                           | 1200 x 1600  -> 4 imagens
+                           | 2250 x 4000  -> 9 imagens
+                           | 4000 x 2250  -> 3 imagens
+                           | 3072 x 4096  -> 6 imagens
+
+--------------------------------------------------------------------------------
+TABELA DETALHADA POR CLASSE
+--------------------------------------------------------------------------------
+
+Nome do objeto | Caracteristicas das amostras
+
+Caneca
+    1 objeto | 2 variacoes de ambiente (dentro - comodo interno de casa;
+    fora - area externa, quintal/jardim) | 2 variacoes de iluminacao
+    (dia - luz natural do sol; noite - iluminacao artificial do comodo) |
+    2 repeticoes por combinacao ambiente x iluminacao |
+    TOTAL DE 8 AMOSTRAS
+
+Chave
+    1 objeto | 2 variacoes de ambiente (dentro - comodo interno de casa;
+    fora - area externa, quintal/jardim) | 2 variacoes de iluminacao
+    (dia - luz natural do sol; noite - iluminacao artificial do comodo) |
+    1 a 4 repeticoes por combinacao (mais amostras em "dia") |
+    TOTAL DE 10 AMOSTRAS
+
+Escova de dente
+    1 objeto | 2 variacoes de ambiente (dentro - comodo interno, banheiro
+    de casa; fora - area externa, quintal/jardim) | 2 variacoes de
+    iluminacao (dia - luz natural do sol; noite - iluminacao artificial
+    do comodo) | 1 a 2 repeticoes por combinacao |
+    TOTAL DE 6 AMOSTRAS
+
+Relogio
+    1 objeto | 2 variacoes de ambiente (dentro - comodo interno de casa;
+    fora - area externa, quintal/jardim) | 2 variacoes de iluminacao
+    (dia - luz natural do sol; noite - iluminacao artificial do comodo) |
+    1 a 4 repeticoes por combinacao (mais amostras em "fora/dia") |
+    TOTAL DE 9 AMOSTRAS
+
+Tenis
+    1 objeto | 2 variacoes de ambiente (dentro - comodo interno de casa;
+    fora - area externa, quintal/jardim) | 2 variacoes de iluminacao
+    (dia - luz natural do sol; noite - iluminacao artificial do comodo) |
+    2 repeticoes por combinacao |
+    TOTAL DE 8 AMOSTRAS
+
+--------------------------------------------------------------------------------
+DISTRIBUICAO POR CLASSE x AMBIENTE x ILUMINACAO
+--------------------------------------------------------------------------------
+
+Classe          | Dentro/dia | Dentro/noite | Fora/dia | Fora/noite | Total
+----------------+------------+--------------+----------+------------+------
+Caneca          |     2      |      2       |    2     |     2      |   8
+Chave           |     3      |      1       |    4     |     2      |  10
+Escova de dente |     2      |      1       |    2     |     1      |   6
+Relogio         |     3      |      1       |    4     |     1      |   9
+Tenis           |     2      |      2       |    2     |     2      |   8
+----------------+------------+--------------+----------+------------+------
+TOTAL           |    12      |      7       |   14     |     8      |  41
+
+--------------------------------------------------------------------------------
+OBSERVACOES
+--------------------------------------------------------------------------------
+
+- O arquivo "chave_dia_fora_03(1).png" tem sufixo "(1)" por ter sido baixado
+  duas vezes, mas NAO e duplicata de "Chave_dia_fora_03.png": os dois
+  arquivos sao distintos (conteudos diferentes).
+
+- As resolucoes variam porque as fotos originais foram tiradas com cameras
+  celulares diferentes e em modos diferentes (retrato/paisagem).
+
+- A cobertura de amostras nao e uniforme: faltam repeticoes noturnas para
+  chave, escova e relogio. Se o trabalho exigir balanceamento entre as
+  classes/condicoes, vale capturar mais fotos noturnas.
+
+- Descricoes de ambiente e iluminacao inferidas a partir do padrao de
+  nomes dos arquivos; conferir com o registro real das capturas.
+================================================================================
